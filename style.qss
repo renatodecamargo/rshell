@@ -1,0 +1,168 @@
+QApplication {
+}
+
+QWidget {
+    color: rgb(221, 221, 221);
+    background-color: rgb(32,32,32);
+    font: 12pt "Segoe UI";
+}
+
+QWidget:item:selected
+{
+    border: 0px solid #999900;
+    background: transparent;
+}
+
+QWidget:item:checked
+{
+    font-weight: bold;
+}
+
+QHBoxLayout {
+    background-color: transparent;
+}
+
+QVBoxLayout {
+    background-color: transparent;
+}
+
+QMenu {
+    background-color: transparent;
+}
+
+QMenu::hover {
+    background-color: transparent;
+}
+
+QPushButton {
+    border: 2px solid rgb(37,39,48);
+    border-radius: 10px;
+    padding: 0 20px;
+    background-color: rgb(40,40,40);
+}
+
+QPushButton:hover {
+    background-color: green;
+}
+
+/* QPushButton:focus { background-color: green; } */
+
+QPushButton:pressed { background-color: black; }
+
+QLineEdit, QPlainTextEdit {
+    border: 2px solid rgb(37,39,48);
+    border-radius: 10px;
+    color: #fff;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: rgb(69,69,69);
+}
+
+QLineEdit::hover, QPlainTextEdit::hover {
+    border: 2px solid rgb(48,50,62);
+}
+
+QLineEdit::focus, QPlainTextEdit::focus {
+    border: 2px solid rgb(85,170,255);
+    background-color: rgb(40,40,40);
+}
+
+QComboBox {
+    border: 2px solid rgb(37,39,48);
+    border-radius: 10px;
+    padding: 0 8px;
+    background-color: rgb(69,69,69);
+}
+
+QToolButton {
+    background-position: left center;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    text-align: left;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+QTooButton:focus {
+    background-color: rgb(69,69,69);
+    border: 2px solid rgb(37,39,48);
+}
+
+QTabWidget::pane {
+  border: 1px solid lightgray;
+  top:-1px; 
+  background: rgb(69,69,69); 
+} 
+
+QTabBar::tab {
+  background: rgb(69,69,69); 
+  padding: 15px;
+}
+
+QTabBar::tab:hover
+{
+    text-decoration: bold;
+}
+
+QTabBar::tab:selected { 
+  background: rgb(32,32,32);
+  border: 1px solid white;
+  margin-bottom: -1px; 
+}
+
+/*
+QHeaderView::section:horizontal
+{
+    border-top: 1px solid #fffff8;
+}
+
+QHeaderView::section:vertical
+{
+    border-left: 1px solid #fffff8;
+}
+*/
+
+QTableWidget {
+    gridline-color: #fffff8;
+    font-size: 8pt;
+}
+
+QTableWidget::item {
+    border: 0px; 
+    padding: 5px;
+}
+
+QTableWidget QTableCornerButton::section {
+    border-style: none;
+}
+
+QHeaderView::section {
+    background-color: #646464;
+    padding: 4px;
+    border: 1px solid #fffff8;
+    font-size: 14pt;
+    border-style: none;
+    border-bottom: 1px solid #fffff8;
+    border-right: 1px solid #fffff8;    
+}
+
+QHeaderView::section
+{
+    background-color: #646464;
+    padding: 4px;
+    font-size: 14pt;
+    border-style: none;
+    border-bottom: 1px solid #fffff8;
+    border-right: 1px solid #fffff8;
+}
+
+QHeaderView::section:horizontal
+{
+    border-top: 1px solid #fffff8;
+}
+
+QHeaderView::section:vertical
+{
+    border-left: 1px solid #fffff8;
+}
+*/
